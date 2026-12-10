@@ -1,0 +1,55 @@
+{
+  "_version" : "2.1.0",
+  "_songName" : "Look at the Sky",
+  "_songSubName" : "",
+  "_songAuthorName" : "Porter Robinson",
+  "_levelAuthorName" : "b1az3r",
+  "_beatsPerMinute" : 120,
+  "_songTimeOffset" : 0,
+  "_shuffle" : 0,
+  "_shufflePeriod" : 0.5,
+  "_previewStartTime" : 1,
+  "_previewDuration" : 30,
+  "_songFilename" : "song.ogg",
+  "_coverImageFilename" : "skUntitled.jpg",
+  "_environmentName" : "DefaultEnvironment",
+  "_allDirectionsEnvironmentName" : "GlassDesertEnvironment",
+  "_environmentNames" : [
+    "DefaultEnvironment"
+  ],
+  "_colorSchemes" : [
+  ],
+  "_difficultyBeatmapSets" : [
+    {
+      "_beatmapCharacteristicName" : "Standard",
+      "_difficultyBeatmaps" : [
+        {
+          "_difficulty" : "ExpertPlus",
+          "_difficultyRank" : 9,
+          "_beatmapFilename" : "ExpertPlus.dat",
+          "_noteJumpMovementSpeed" : 16,
+          "_noteJumpStartBeatOffset" : 0,
+          "_beatmapColorSchemeIdx" : 0,
+          "_environmentNameIdx" : 0
+        }
+      ]
+    }
+  ],
+  "_customData" : {
+    "_editors" : {
+      "_lastEditedBy" : "ChroMapper",
+      "beatsage" : {
+        "version" : "2.0.0",
+        "id" : "fcd240fe6fda4268bdb79a9927616ef0",
+        "events" : [
+          "DotBlocks",
+          "Obstacles",
+          "Bombs"
+        ]
+      },
+      "ChroMapper" : {
+        "version" : "0.13.892"
+      }
+    }
+  }
+}
